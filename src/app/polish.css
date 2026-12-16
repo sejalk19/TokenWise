@@ -1,0 +1,24 @@
+.line-name b{font-size:12px;color:#30483a}
+.lead-optional{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:7px}
+.lead-optional input,.lead-optional select{height:33px;min-width:0;width:100%;padding:0 8px;border:1px solid #d9e2da;border-radius:5px;background:#fff;outline:none;color:#526159;font-size:9px}
+.public-report{min-height:100vh;max-width:860px;margin:0 auto;padding:32px 24px 70px;color:#172522}
+.public-report nav{display:flex;align-items:center;justify-content:space-between;padding-bottom:19px;border-bottom:1px solid #e1e8e2;color:#819088;font-size:9px;letter-spacing:1px}
+.public-report header{padding:57px 0 27px}
+.public-report header h1{font-size:42px;letter-spacing:-1.6px;line-height:1.15;margin:13px 0}
+.public-report header h1 em{font-family:Georgia,serif;color:#397450;font-weight:400}
+.public-report header p{font-size:12px;color:#74817b}
+.public-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:13px}
+.public-metrics>div{display:flex;flex-direction:column;gap:8px;padding:16px;border:1px solid #e4eae5;border-radius:7px;background:#fff}
+.public-metrics small{font-size:8px;letter-spacing:.8px;color:#809087}
+.public-metrics b{font-size:24px;letter-spacing:-.6px}
+.public-panel{padding:18px;margin:10px 0;background:#fff;border:1px solid #e4eae5;border-radius:7px}
+.public-panel h2{font-size:14px;margin:0 0 10px}
+.public-workload,.public-recommendation{display:flex;justify-content:space-between;gap:15px;padding:10px 0;border-top:1px solid #edf1ed;font-size:10px}
+.public-workload span,.public-recommendation p{color:#7c8981}
+.public-recommendation{align-items:center}
+.public-recommendation small{color:#435f4c;font-weight:650}
+.public-recommendation p{margin:5px 0 0;line-height:1.5}
+.public-recommendation>b{color:#46724f;white-space:nowrap}
+.public-disclaimer{margin:18px 0;color:#74817b;font-size:10px;line-height:1.7}
+.public-report>.button{width:max-content}
+@media(max-width:650px){.lead-optional{grid-template-columns:1fr}.public-report{padding:22px 15px 50px}.public-report header{padding:40px 0 22px}.public-report header h1{font-size:32px}.public-metrics>div{padding:11px 8px}.public-metrics b{font-size:18px}.public-panel{padding:14px 11px}.public-workload,.public-recommendation{font-size:9px}.public-recommendation{align-items:flex-start}}
